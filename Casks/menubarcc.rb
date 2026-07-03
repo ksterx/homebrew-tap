@@ -1,6 +1,6 @@
 cask "menubarcc" do
-  version "2.1.0"
-  sha256 "0753de011f79fb6b9076ee7fe6e90e08353a59c2ee4121c48c39c9b6d6fecee0"
+  version "2.1.1"
+  sha256 "9f3f7e156aa1ca60232378cbd847ee06f180d59d620bbf3c2aac3a1904d9b0f0"
 
   url "https://github.com/ksterx/MenubarCC/releases/download/v#{version}/MenubarCC-#{version}.dmg"
   name "MenubarCC"
